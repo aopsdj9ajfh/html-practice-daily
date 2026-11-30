@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+body {
+    background-color: rgba(13, 209, 231, 0.333);
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+.container {
+    text-align: center;
+}
+.game-box {
+    width: 600px;
+    height: 180px;
+    border: 2px solid #333;
+    background: #bcc514;
+    position: relative;
+    overflow: hidden;
+    margin: 10px 0;
+}
+.ground {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #333;
+}
+.dino {
+    width: 22px;
+    height: 44px;
+    background-color: #333;
+    position: absolute;
+    bottom: 4px;
+    left: 40px;
+    border-radius: 4px;
+    transition: bottom 0.2s ease;
+}
+.dino.jump {
+    bottom: 80px;
+}
+.cactus {
+    width: 24px;
+    height: 40px;
+    background-color: #228822;
+    position: absolute;
+    bottom: 4px;
+    right: 0;
+}
+.info {
+    margin-top: 10px;
+    font-size: 18px;
+}
+#tip {
+    color: #666;
+    margin-top: 6px;
+    font-size: 14px;
+}
