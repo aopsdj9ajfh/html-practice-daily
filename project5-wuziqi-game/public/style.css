@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f4f4f4;
+    font-family: "Microsoft Yahei",sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+.container {
+    text-align: center;
+}
+h1 {
+    margin-bottom: 12px;
+    color: #333;
+}
+.info {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+#tip {
+    margin-right: 20px;
+}
+#resetBtn {
+    padding: 6px 14px;
+    border: none;
+    background: #333;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#resetBtn:hover {
+    background: #555;
+}
+#chess {
+    border: 2px solid #666;
+    background-color: #DEB887;
+}
