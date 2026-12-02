@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>像素小鸟 Flappy Bird - 排行榜版</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="main">
+            <div class="container">
+                <canvas id="gameCanvas"></canvas>
+                <div id="tip">点击 / 按空格跳跃</div>
+                <div id="score">分数: 0</div>
+                <div id="submitBox" class="hide">
+                    <input type="text" id="playerName" placeholder="请输入您的姓名">
+                    <button id="submitBtn">提交分数</button>
+                </div>
+            </div>
+        </div>
+        <div class="rank-panel hide">
+            <h2>🏆排行榜top10</h2>
+            <ul id="rankListDom"></ul>
+            <button id="refreshRank">刷新榜单</button>
+        </div>
+        <script src="game.js"></script>
+    </body>
+</html>
