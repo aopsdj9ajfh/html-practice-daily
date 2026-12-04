@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>天气日期查询网站</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="panel-container">
+        <!--日期模块-->
+        <div class="date-section">
+            <div class="date-main">
+                <span id="year-month"></span>
+                <span id="day"></span>
+            </div>
+            <div class="date-sub">
+                <span id="weekday"></span>
+                <span class="divider">|</span>
+                <span id="festival">加载中</span>
+            </div>
+            <div class="solar-term" id="solarTerm"></div>
+        </div>
+
+        <!--天气模块-->
+        <div class="weather-section">
+            <div class="weather-main">
+                <div class="weather-icon" id="weatherIcon">☀️</div>
+                <div class="temperature">
+                    <span id="temp">--</span>
+                    <span class="unit">℃</span>
+                </div>
+            </div>
+            <div class="weather-desc" id="weatherDesc">加载中</div>
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="label">体感温度:</span>
+                    <span id="feelsLike">--</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">风力:</span>
+                    <span id="wind">--</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">湿度:</span>
+                    <span id="humidity">--</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

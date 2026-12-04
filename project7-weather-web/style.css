@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #252526;
+    border-radius: 8px;
+    padding: 24px;
+    border: 1px solid #3c3c3c;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+/*日期模块*/
+.date-section {
+    text-align: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #3c3c3c;
+}
+
+.date-main {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+#year-month {
+    font-size: 20px;
+    color: #9cdcfe;
+    font-weight: 500;
+}
+
+#day {
+    font-size: 42px;
+    font-weight: 700;
+    color: #d4d4d4;
+    line-height: 1;
+}
+
+.date-sub {
+    font-size: 14px;
+    color: #8e8ee8;
+    margin-bottom: 6px;
+}
+
+.divider {
+    margin: 0 8px;
+    color: #555;
+}
+
+.solar-term {
+    font-size: 13px;
+    color: #d0a310;
+}
+
+/*天气模块*/
+.weather-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.weather-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.weather-icon {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.temperature {
+    display: flex;
+    align-items: flex-start;
+}
+
+#temp {
+    font-size: 48px;
+    font-weight: 300;
+    line-height: 1;
+    color: #d4d4d4;
+}
+
+.unit {
+    font-size: 18px;
+    margin-top: 4px;
+    color: #858585;
+}
+
+.weather-desc {
+    text-align: center;
+    font-size: 16px;
+    color: #9cdcfe;
+    margin-bottom: 8px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 12px;
+    border-top: 1px solid #3c3c3c;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.detail-item .label {
+    font-size: 12px;
+    color: #858585;
+}
+
+.detail-item span:last-child {
+    font-size: 14px;
+    color: #d4d4d4;
+}
+/*系统浅色主题自动适配*/
+@media (prefers-color-scheme: light) {
+    body {
+        background-color: #ffffff;
+        color: #333333;
+    }
+    .panel-container {
+        background-color: #f3f3f3;
+        border-color: #e0e0e0;
+    }
+    #year-month {color: #0066cc; }
+    .weather-desc {color: #0066cc; }
+    .solar-term {color: #cd6600; }
+}
